@@ -1,0 +1,7 @@
+{
+  "smtp_sender_email": "user@example.com",
+  "smtp_receiver_email": "admin@example.com",
+  "smtp_password": "your-16-char-passcord",
+  "threshold": 10,
+  "large_file_size": 100
+}
